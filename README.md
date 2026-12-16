@@ -27,9 +27,9 @@ I photographed the room through the peephole and gave the photo to three depth e
 
 A ring of colored lights where one light turns off at a time. Stare at the center and the cones in your eyes get tired, so the empty gap glows with the opposite color.
 
-<img src="images/lilac_chaser_wiring.jpg" width="300" alt="Open wooden frame showing 12 NeoPixel jewels wired to an Arduino">
+<img width="1206" height="1335" alt="lilac_chaser_lit" src="https://github.com/user-attachments/assets/b9527c8a-3093-426a-aade-b36f76c272f0" />
 
 I filmed the ring in three colors and asked CLIP and SigLIP what was in the dark spot. Then I ran the same video through a simple simulation of eye fatigue and asked again. Once that step was added, the models named the opposite color with scores of 0.80 to 1.0. They could recognize the color. They just had no eyes to get tired.
 
-![Raw video frames beside the eye fatigue simulation for cyan, yellow-green, and purple lights](images/lilac_raw_vs_model.png)
+
 
